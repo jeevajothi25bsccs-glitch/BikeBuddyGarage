@@ -1,0 +1,16 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    prefer_const_constructors: ignore
+    prefer_const_literals_to_create_immutables: ignore
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_empty_else: true
+    prefer_single_quotes: true
